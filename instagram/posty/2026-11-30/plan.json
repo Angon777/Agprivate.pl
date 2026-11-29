@@ -1,0 +1,85 @@
+[
+  {
+    "id": "wt",
+    "data": "2026-12-01",
+    "godzina": "19:00",
+    "typ": "karuzela",
+    "temat": "Pakiet medyczny: 5 pytań, zanim podpiszesz (4 miesiące do kardiologa)",
+    "zrodlo": "Zdrowie (pakiety) nr 1 (+ nr 15)",
+    "pliki": [
+      "zdrowie-01.jpg",
+      "zdrowie-02.jpg",
+      "zdrowie-03.jpg",
+      "zdrowie-04.jpg",
+      "zdrowie-05.jpg",
+      "zdrowie-06.jpg",
+      "zdrowie-07.jpg",
+      "zdrowie-08.jpg"
+    ],
+    "alt": [
+      "Andrzej Gonczar w białej koszuli siedzi w granatowym fotelu. Napis: 4 miesiące do kardiologa. Co sprawdzić, zanim kupisz pakiet? 5 pytań przed podpisem.",
+      "Granatowa plansza. Napis: Skierowanie jest. Wyniki są. Termin: za 4 miesiące. Wyniki leżą w szufladzie, a pytań przybywa.",
+      "Żółta plansza. Pytanie 1: Których lekarzy obejmuje? Sprawdź, czy na liście są specjaliści, których potrzebujesz, i czy trzeba skierowania.",
+      "Granatowa plansza. Pytanie 2: Czy badania są w cenie? Zobacz, które badania są w zakresie, a za które zapłacisz osobno.",
+      "Żółta plansza. Pytanie 3: Gdzie są placówki? Pakiet działa tam, gdzie są przychodnie partnerskie. Sprawdź swoje miasto.",
+      "Granatowa plansza. Pytania 4 i 5: Kto jest objęty? Co jest wyłączone? Czy możesz dopisać dziecko lub partnera. Wyłączenia i limity w OWU.",
+      "Żółta plansza z tabelą. Policz, ile wydajesz dziś: prywatne wizyty w roku A, badania w roku B, Twój koszt bez pakietu A plus B. Porównaj ze składką.",
+      "Andrzej Gonczar w granatowym garniturze przed biurowcem. Napis: Przejdę z Tobą te 5 pytań. Napisz ZDROWIE w komentarzu. Zakres, limity i wyłączenia w OWU."
+    ],
+    "opis": "4 miesiące czekania na kardiologa. Zanim kupisz prywatny pakiet medyczny, zadaj sobie 5 pytań.\n\nSkierowanie jest, wyniki są, a termin na NFZ odległy. Wtedy pakiet zdrowotny wydaje się prostym rozwiązaniem. Bywa nim, jeśli wiesz, co kupujesz.\n\nPrzed podpisem sprawdź: których specjalistów obejmuje pakiet, czy badania są w cenie, gdzie są placówki w Twoim mieście, czy możesz dopisać dziecko lub partnera i co jest wyłączone.\n\nPotem policz, ile w tym roku kosztowały Cię prywatne wizyty i badania. Ten wynik porównaj ze składką.\n\nNapisz ZDROWIE w komentarzu, a przejdę z Tobą te pytania.\n\nAndrzej Gonczar, agent ubezpieczeniowy PZU. Zakres, limity i wyłączenia każdego pakietu znajdziesz w OWU.\n\n#pakietmedyczny #prywatnaopiekamedyczna #ubezpieczeniezdrowotne #finanserodzinne #agentubezpieczeniowy",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; bez cech produktu i bez statystyk"
+  },
+  {
+    "id": "sr",
+    "data": "2026-12-02",
+    "godzina": "19:00",
+    "typ": "rolka",
+    "temat": "Piątek, 20:00 – w pakiecie płacisz za termin (opinia)",
+    "zrodlo": "Zdrowie (pakiety) nr 2",
+    "pliki": [
+      "rolka-zdrowie.mp4"
+    ],
+    "okladka": "rolka-zdrowie-okladka.jpg",
+    "alt": [
+      "Rolka 28 s, 7 plansz: Piątek, 20:00. Dziecko ma gorączkę, przychodnia zamknięta. W pakiecie płacisz za termin. 3 pytania przed podpisem: czy obejmuje dzieci, jak umówisz wizytę wieczorem, co wyłączają OWU. Napisz ZDROWIE."
+    ],
+    "opis": "Piątek, 20:00 to dobry test pakietu medycznego. Sprawdź swój, zanim będzie potrzebny.\n\nMoim zdaniem w pakiecie zdrowotnym nie płacisz za same wizyty. Płacisz za termin, kiedy dziecko ma gorączkę, a przychodnia jest już zamknięta.\n\nDlatego przed podpisem zadaj trzy pytania: czy pakiet obejmuje dzieci, jak umówisz wizytę wieczorem lub w weekend i co wyłączają OWU.\n\nNapisz ZDROWIE w komentarzu, a pomogę Ci to sprawdzić.\n\nAndrzej Gonczar, agent ubezpieczeniowy PZU. Zakres i wyłączenia znajdziesz w OWU.\n\n#pakietmedyczny #zdrowiedziecka #prywatnaopiekamedyczna #pracującamama #agentubezpieczeniowy",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; muzyka Bach Preludium C-dur (domena publiczna, z nut)"
+  },
+  {
+    "id": "czw",
+    "data": "2026-12-03",
+    "godzina": "19:00",
+    "typ": "grafika",
+    "temat": "Kulisy: nie zacząłem od obcych, zacząłem od znajomych",
+    "zrodlo": "Czwartek kulisy nr 6",
+    "pliki": [
+      "start-znajomi.jpg"
+    ],
+    "alt": [
+      "Andrzej Gonczar w szarej marynarce i koszulce, uśmiechnięty, patrzy w bok. Na żółtej karcie napis: Nie zacząłem od obcych. Zacząłem od znajomych. Pierwsze polisy posagowe podpisałem z koleżankami, które same zarabiają na dom i dzieci."
+    ],
+    "opis": "Moje pierwsze polisy nie trafiły do obcych. Podpisałem je z koleżankami, które same zarabiają na dom i dzieci.\n\nNa co dzień prowadzę firmę transportową. Doradztwo w PZU to dla mnie nowy kierunek i zacząłem go od najbliższego otoczenia.\n\nPierwsze rozmowy dotyczyły jednego: jak odkładać na przyszłość dziecka, kiedy cały domowy budżet jest na Twojej głowie. Skończyły się polisami posagowymi.\n\nWtedy zobaczyłem, że ten temat naprawdę trafia. Sam jestem ojcem syna-studenta i co miesiąc widzę, ile kosztuje dorosłość dziecka, gdy nie ma na nią odłożonego kapitału.\n\nJeśli zastanawiasz się, od czego zacząć oszczędzanie dla dziecka, napisz START w komentarzu.\n\nAndrzej Gonczar, agent ubezpieczeniowy PZU. Zakres i warunki każdej polisy znajdziesz w OWU.\n\n#polisaposagowa #oszczędzaniedladziecka #samodzielnamama #kulisypracy #agentubezpieczeniowy",
+    "status": "wstrzymany",
+    "powod": "wzmianka o pierwszych klientkach (anonimowo) – potrzebne potwierdzenie Andrzeja, że koleżanki się zgadzają"
+  },
+  {
+    "id": "nd",
+    "data": "2026-12-06",
+    "godzina": "10:00",
+    "typ": "grafika",
+    "temat": "Zdrowe jedzenie to inwestycja, nie wyrzeczenie",
+    "zrodlo": "Niedziela nr 47",
+    "pliki": [
+      "nawyki-inwestycja.jpg"
+    ],
+    "alt": [
+      "Żółta plansza z granatowym tekstem: Zdrowe jedzenie to dla mnie inwestycja, nie wyrzeczenie. Jak w finansach: liczy się to, co robisz regularnie, a nie jeden idealny tydzień."
+    ],
+    "opis": "Zdrowe jedzenie traktuję jak inwestycję, nie jak wyrzeczenie. Niedziela to dobry dzień, żeby to wyjaśnić.\n\nStaram się jeść zdrowo. Bez listy zakazów, z jedną zasadą: liczy się to, co robię regularnie, a nie jeden idealny tydzień.\n\nW finansach widzę to samo. O wyniku decydują regularność i czas, a nie jeden duży zryw raz na kilka lat.\n\nNapisz w komentarzu jeden nawyk przy stole, który u Ciebie działa.\n\n#zdroweodżywianie #zdrowenawyki #niedzielnyspokój #regularność #andrzejgonczar",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; post osobisty bez produktu"
+  }
+]
