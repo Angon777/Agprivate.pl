@@ -1,0 +1,83 @@
+[
+  {
+    "id": "wt",
+    "data": "2026-12-08",
+    "godzina": "19:00",
+    "typ": "karuzela",
+    "temat": "Grupówka z pracy: na ile lat wystarczy rodzinie? (4 pytania + dzielenie)",
+    "zrodlo": "Grupowe dla firm nr 7 (+ nr 1, 6)",
+    "pliki": [
+      "grupowe-01.jpg",
+      "grupowe-02.jpg",
+      "grupowe-03.jpg",
+      "grupowe-04.jpg",
+      "grupowe-05.jpg",
+      "grupowe-06.jpg",
+      "grupowe-07.jpg"
+    ],
+    "alt": [
+      "Andrzej Gonczar w granatowym garniturze przed biurowcem, ręce skrzyżowane. Napis: Masz grupówkę z pracy. Na ile lat wystarczy rodzinie? Dwie liczby i jedno dzielenie.",
+      "Granatowa plansza. Napis: Mamy coś z pracy. Chyba wystarczy. Składka schodzi z pensji albo płaci ją firma, dlatego łatwo nie wiedzieć, ile wynosi suma.",
+      "Żółta plansza. Pytanie 1: Jaka jest suma ubezpieczenia? To kwota dla rodziny, znajdziesz ją w deklaracji przystąpienia albo w kadrach.",
+      "Granatowa plansza. Pytania 2 i 3: Kogo obejmuje? Co jest wyłączone? Tylko Ciebie czy też partnera i dzieci. Wyłączenia i limity opisuje OWU.",
+      "Żółta plansza. Pytanie 4: Co po zmianie pracy? Grupówka jest zwykle związana z pracodawcą, zapytaj o kontynuację indywidualną.",
+      "Granatowa plansza z tabelą: suma z grupówki A podzielona przez roczne wydatki rodziny B daje liczbę lat. Przykład: 60 000 zł przy wydatkach 5 000 zł miesięcznie to 1 rok.",
+      "Portret Andrzeja Gonczara w granatowym garniturze. Napis: Przejdę z Tobą Twoją grupówkę. Napisz GRUPA w komentarzu. Zakres i wyłączenia w OWU."
+    ],
+    "opis": "Grupówka z pracy: na ile lat wystarczy Twojej rodzinie? Wystarczą 2 liczby i 1 dzielenie.\n\nUbezpieczenie grupowe w pracy jest wygodne. Składka schodzi z pensji albo płaci ją firma, więc łatwo nie wiedzieć, ile naprawdę wynosi suma ubezpieczenia.\n\nSprawdź cztery rzeczy: jaka jest suma, kogo obejmuje ochrona, co jest wyłączone i co stanie się z ochroną, gdy zmienisz pracę. Znajdziesz to w deklaracji przystąpienia i w OWU albo zapytasz w kadrach.\n\nPotem policz: suma z grupówki podzielona przez roczne wydatki rodziny. Przykład: 60 000 zł przy wydatkach 5 000 zł miesięcznie to 1 rok. To przykład, nie dane z konkretnej polisy.\n\nNapisz GRUPA w komentarzu, a przejdę z Tobą Twoją grupówkę.\n\nAndrzej Gonczar, agent ubezpieczeniowy PZU. Zakres i wyłączenia każdej umowy znajdziesz w OWU.\n\n#ubezpieczeniegrupowe #ubezpieczenienażycie #benefitypracownicze #finanserodzinne #agentubezpieczeniowy",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; przykład liczbowy oznaczony; bez cech produktu; typ Lekcja"
+  },
+  {
+    "id": "sr",
+    "data": "2026-12-09",
+    "godzina": "19:00",
+    "typ": "rolka",
+    "temat": "5,7% w ofercie to nie jest Twój zysk – jak czytać scenariusze PZU",
+    "zrodlo": "log: pomysł Andrzeja „5,7% to nie 5,7% zysku” + Wtorek majątek, Finansowe / utrata wartości przez inflację nr 1",
+    "pliki": [
+      "rolka-scenariusze.mp4"
+    ],
+    "okladka": "rolka-scenariusze-okladka.jpg",
+    "alt": [
+      "Rolka 28 s, 7 plansz: 5,7% w ofercie to nie jest Twój zysk. To scenariusz, założenie, nie obietnica. Wskaźnik do premii, nie roczny zysk. Ile zostanie, zależy od kosztów, czasu i scenariusza. Napisz SCENARIUSZ. Tabela: pesymistyczny 2,6%, bazowy 5,7%, optymistyczny 8,2%, założenia, nie gwarancja."
+    ],
+    "opis": "5,7% w ofercie polisy to scenariusz, a nie obietnica zysku. Zobacz, jak czytać te liczby.\n\nW ofercie PZU zobaczysz trzy scenariusze: pesymistyczny 2,6%, bazowy 5,7% i optymistyczny 8,2%. To wskaźniki do premii, a nie roczny zysk na koncie.\n\nIle zostanie naprawdę, zależy od kosztów, czasu oszczędzania i scenariusza, który się zrealizuje. Te informacje znajdziesz w dokumencie KID i w OWU. Liczby z oferty to założenia, nie gwarancja.\n\nNapisz SCENARIUSZ w komentarzu, a pokażę Ci, jak przeczytać Twoją ofertę.\n\nAndrzej Gonczar, agent ubezpieczeniowy PZU. Zakres, koszty i ryzyko opisują KID i OWU.\n\n#polisaposagowa #oszczędzaniedladziecka #kapitałdladziecka #finanserodzinne #agentubezpieczeniowy",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; stopy jako scenariusze PZU z dopiskiem „założenia, nie gwarancja”; muzyka Bach Preludium C-dur (domena publiczna, z nut); typ Opinia"
+  },
+  {
+    "id": "czw",
+    "data": "2026-12-10",
+    "godzina": "19:00",
+    "typ": "grafika",
+    "temat": "Tip: OWU bez bólu głowy – szukaj 3 sekcji",
+    "zrodlo": "Czwartek tipy nr 21",
+    "pliki": [
+      "owu-3-sekcje.jpg"
+    ],
+    "alt": [
+      "Granatowa grafika z żółtymi cyframi. Napis: OWU bez bólu głowy. Szukaj 3 sekcji: 1 suma – ile i za co dostaniesz, 2 wyłączenia – kiedy nie dostaniesz nic, 3 zgłoszenie – co, gdzie i w jakim terminie."
+    ],
+    "opis": "OWU bywa długie, ale na start wystarczą 3 sekcje: suma, wyłączenia i zgłoszenie.\n\nSuma ubezpieczenia mówi, ile i za co możesz dostać. Sprawdź, czy ta kwota ma sens w Twojej sytuacji.\n\nWyłączenia to lista sytuacji, w których ubezpieczyciel nie wypłaci świadczenia. Tę część czytam najuważniej.\n\nProcedura zgłoszenia mówi, co zgłosić, gdzie i w jakim terminie. Spóźnione albo niepełne zgłoszenie może opóźnić wypłatę.\n\nNapisz OWU w komentarzu, a pomogę Ci znaleźć te trzy miejsca w Twojej umowie.\n\nAndrzej Gonczar, agent ubezpieczeniowy PZU.\n\n#owu #ogólnewarunkiubezpieczenia #ubezpieczenienażycie #finanserodzinne #agentubezpieczeniowy",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; ogólna porada bez cech produktu; typ Lekcja"
+  },
+  {
+    "id": "nd",
+    "data": "2026-12-13",
+    "godzina": "20:00",
+    "typ": "grafika",
+    "temat": "Na motocyklu ryzyka nie wyeliminujesz, możesz nim zarządzać",
+    "zrodlo": "Niedziela nr 10",
+    "pliki": [
+      "motocykl-ryzyko.jpg"
+    ],
+    "alt": [
+      "Andrzej Gonczar w szarej marynarce i koszulce patrzy w bok. Napis: Na motocyklu ryzyka nie wyeliminujesz. Możesz nim zarządzać. Z pieniędzmi jest podobnie."
+    ],
+    "opis": "Na motocyklu ryzyka nie wyeliminujesz. Możesz nim zarządzać i to dla mnie najważniejsza lekcja z trasy.\n\nKask i dobra odzież, przegląd przed sezonem, tempo dopasowane do drogi i pogody. Żadna z tych rzeczy nie sprawia, że ryzyko znika. Zmieniają to, jak duże będą skutki, jeśli coś się stanie.\n\nZ pieniędzmi widzę to podobnie. Nie przewidzisz choroby, przerwy w zarobkach ani tego, jak zachowają się rynki. Możesz się przygotować: poduszka finansowa, plan oszczędzania i ochrona na wypadek, gdy dochód zniknie.\n\nJeździsz na motocyklu? Napisz MOTO w komentarzu, pogadamy o trasach na wiosnę.\n\n#motocykl #motocyklista #zarządzanieryzykiem #finanseosobiste #agentubezpieczeniowy",
+    "status": "gotowy",
+    "powod": "testy ig-opis OK; refleksja bez zmyślonych zdarzeń; test godziny 20:00; typ Opinia"
+  }
+]
