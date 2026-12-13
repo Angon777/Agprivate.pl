@@ -1,0 +1,83 @@
+[
+ {
+  "id": "wt",
+  "data": "2026-12-15",
+  "godzina": "19:00",
+  "typ": "karuzela",
+  "temat": "Premia świąteczna czy benefit na cały rok? 5 pytań przed ubezpieczeniem grupowym (dla właścicieli firm)",
+  "zrodlo": "Grupowe dla firm nr 8 (+ nr 6, 13, 14)",
+  "pliki": [
+   "benefit-01.jpg",
+   "benefit-02.jpg",
+   "benefit-03.jpg",
+   "benefit-04.jpg",
+   "benefit-05.jpg",
+   "benefit-06.jpg",
+   "benefit-07.jpg"
+  ],
+  "alt": [
+   "Granatowa plansza z dużym żółtym napisem: 1 czy 12? Pod spodem: Premia świąteczna cieszy miesiąc. Benefit działa cały rok.",
+   "Żółta plansza. Cytat: Chcę podziękować zespołowi za dobry rok. Premia gotówkowa to dobry gest, ale w styczniu zwykle już jej nie widać.",
+   "Granatowa plansza. Napis: Część budżetu na ochronę dla zespołu. Ubezpieczenie grupowe albo pakiet medyczny działa każdego miesiąca, nie tylko w dniu wypłaty.",
+   "Żółta plansza. Pytania 1 i 2: Kogo obejmie ochrona? Jaka suma ma sens? Tylko pracowników czy też ich rodziny.",
+   "Granatowa plansza. Pytania 3 i 4: Ile kosztuje na osobę? Co po odejściu z firmy? Koszt z oferty dla firmy, zasady kontynuacji w OWU.",
+   "Żółta plansza. Pytanie 5: Czy zespół będzie wiedział, co dostał? Benefit, o którym nikt nie wie, nie buduje lojalności.",
+   "Portret Andrzeja Gonczara w granatowym garniturze. Napis: Porównam premię z benefitem na Twoich liczbach. Napisz BENEFIT w komentarzu. Zakres i wyłączenia w OWU."
+  ],
+  "opis": "Premia świąteczna cieszy przez miesiąc. Benefit dla zespołu może działać przez 12.\n\nGrudzień to dobry moment, żeby podziękować ludziom za rok pracy. Premia gotówkowa to dobry gest, ale w styczniu zwykle trudno ją jeszcze zauważyć.\n\nInna droga to przeznaczyć część budżetu na ubezpieczenie grupowe albo pakiet medyczny dla pracowników. Taki benefit działa każdego miesiąca, nie tylko w dniu wypłaty.\n\nZanim wybierzesz, sprawdź 5 rzeczy: kogo obejmie ochrona, jaka suma ma sens, ile kosztuje na osobę, co po odejściu pracownika z firmy i czy zespół będzie wiedział, co dostał. Koszt poznasz z oferty przygotowanej dla Twojej firmy, a zakres i wyłączenia z OWU.\n\nNapisz BENEFIT w komentarzu, a porównam premię z benefitem na Twoich liczbach.\n\nAndrzej Gonczar, agent ubezpieczeniowy. Zakres i wyłączenia każdej umowy opisują OWU.\n\n#ubezpieczeniegrupowe #benefitypracownicze #pakietmedyczny #małafirma #przedsiębiorca",
+  "status": "gotowy",
+  "powod": "testy ig-opis OK (rola B, okno 85 zn., 1 prośba, 5 hashtagów); bez cen i cech produktu; bez nazwy ubezpieczyciela (zasada od 11.12); typ Lekcja"
+ },
+ {
+  "id": "sr",
+  "data": "2026-12-16",
+  "godzina": "19:00",
+  "typ": "rolka",
+  "temat": "Te same 200 zł: 18 lat czy 10? Czas robi więcej niż kwota (oszczędzanie dla dziecka)",
+  "zrodlo": "Wtorek życie, posagowa / biznesowy nr 4 (fokus: kapitał dla dziecka)",
+  "pliki": [
+   "rolka-start.mp4"
+  ],
+  "okladka": "rolka-start-okladka.jpg",
+  "alt": [
+   "Rolka 27 s, 7 plansz: Te same 200 zł, 18 lat czy 10? Oszczędzanie dla dziecka często czeka na lepszy moment. Aż zostaje 10 lat zamiast 18. Same wpłaty 43 200 zł kontra 24 000 zł. Z procentem składanym różnica rośnie. Kwota może być mała, najwięcej robi czas, napisz START. Tabela przy założeniu 4% rocznie: 18 lat ok. 63 tys. zł, 15 lat ok. 49 tys. zł, 10 lat ok. 29 tys. zł; założenia, nie gwarancja."
+  ],
+  "opis": "Ile zmienia 8 lat? Te same 200 zł miesięcznie dla dziecka: raz przez 18 lat, raz przez 10.\n\nPrzez 18 lat wpłacisz 43 200 zł, przez 10 lat 24 000 zł. Przy założeniu 4% rocznie różnica rośnie: ok. 63 tys. zł wobec ok. 29 tys. zł. To założenia, nie gwarancja wyniku, bez podatku i kosztów produktu.\n\nOszczędzanie dla dziecka łatwo przesunąć na styczeń, potem na kolejny rok. Kwota może być mała. Najwięcej robi czas.\n\nJednym ze sposobów jest polisa posagowa: oszczędzanie połączone z ochroną życia rodzica. Zakres, koszty i wyłączenia opisują OWU i KID.\n\nNapisz START w komentarzu, a policzę, ile da Twoja kwota.\n\nAndrzej Gonczar, agent ubezpieczeniowy.\n\n#polisaposagowa #oszczędzaniedladziecka #kapitałdladziecka #procentskładany #finanserodzinne",
+  "status": "gotowy",
+  "powod": "testy ig-opis OK (rola A, hook w rolce); hook #17 Starcie, 6 słów; liczby z założeniem 4% i dopiskiem „założenia, nie gwarancja”; muzyka Bach Preludium C-dur (domena publiczna, z nut); typ Dowód"
+ },
+ {
+  "id": "czw",
+  "data": "2026-12-17",
+  "godzina": "19:00",
+  "typ": "grafika",
+  "temat": "Kulisy: nie sprzedaję, tłumaczę – moje 3 kroki rozmowy z klientem",
+  "zrodlo": "Czwartek kulisy nr 14",
+  "pliki": [
+   "nie-sprzedaje-tlumacze.jpg"
+  ],
+  "alt": [
+   "Żółta grafika z granatowym tekstem. Napis: Nie sprzedaję. Tłumaczę. 1 Pytam, co chcesz chronić: dochód, dzieci, firmę, plany. 2 Tłumaczę, ile to kosztuje, kiedy jest wypłata, a kiedy nie. 3 Ty decydujesz, bez presji i bez terminu do jutra."
+  ],
+  "opis": "Nie sprzedaję. Tłumaczę. Tak wygląda moja rozmowa o ubezpieczeniu, w 3 krokach.\n\nNajpierw pytam, co chcesz chronić: dochód, dzieci, firmę, plany. Bez tego każda polisa to strzał na ślepo.\n\nPotem tłumaczę, jak działa ochrona: ile kosztuje, kiedy jest wypłata, a kiedy jej nie ma. Wyłączenia omawiam tak samo dokładnie jak sumę ubezpieczenia.\n\nDecyzję podejmujesz Ty. Możesz wziąć ofertę do domu, przeczytać OWU i wrócić z pytaniami. Bez presji i bez terminu „do jutra”.\n\nNapisz PYTANIE w komentarzu, a odpowiem na to, co Cię zastanawia w ubezpieczeniach.\n\nAndrzej Gonczar, agent ubezpieczeniowy.\n\n#agentubezpieczeniowy #ubezpieczenienażycie #owu #świadomedecyzje #finanserodzinne",
+  "status": "gotowy",
+  "powod": "testy ig-opis OK (rola B, okno 84 zn.); treść zgodna z misją marki, bez zmyślonych historii; rotacja: Czwartek kulisy; typ Lekcja"
+ },
+ {
+  "id": "nd",
+  "data": "2026-12-20",
+  "godzina": "20:00",
+  "typ": "grafika",
+  "temat": "Przed świętami: pieniądze można odłożyć, czasu z dzieckiem nie",
+  "zrodlo": "Niedziela nr 60",
+  "pliki": [
+   "czas-z-dzieckiem.jpg"
+  ],
+  "alt": [
+   "Andrzej Gonczar w białej koszuli siedzi w granatowym fotelu przy oknie. Napis: Pieniądze można odłożyć na później. Czasu z dzieckiem nie."
+  ],
+  "opis": "Pieniądze można odłożyć na później. Czasu z dzieckiem nie da się odłożyć.\n\nNa co dzień rozmawiam o liczbach: ile odkładać, przez ile lat, co daje procent składany. A najważniejsza inwestycja w rodzinie nie ma tabeli.\n\nMój syn jest już na studiach. Wiem, jak szybko mijają lata, kiedy dziecko jest w domu. Tego czasu nie nadrobi się przelewem.\n\nDlatego w te święta chcę mniej liczyć, a więcej być.\n\nA Ty? Napisz w komentarzu jednym słowem, co najbardziej lubisz robić z bliskimi w święta.\n\n#święta #czaszrodziną #rodzina #ojciecisyn #refleksja",
+  "status": "gotowy",
+  "powod": "testy ig-opis OK (rola B, okno 72 zn.); post lifestyle bez produktu; wzmianka o synu zgodna z wcześniej opublikowanymi postami; typ Opinia"
+ }
+]
